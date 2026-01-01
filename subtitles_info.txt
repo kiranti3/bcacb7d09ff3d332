@@ -1,0 +1,26 @@
+# Subtitles for [Toonworld4all] Re Zero - Starting Life in Another World S02E05 1080p HEVC 10bit BluRay Multi Audio ESub
+
+Language: eng
+Title: Toonworld4all.me
+Format: ass (ass)
+URL: https://pub-02a3a857ed68473582dbf7ab469a3932.r2.dev/subtitles/2b61e905fc46183e_eng_0.ass
+Filename: 2b61e905fc46183e_eng_0.ass
+
+--------------------------------------------------------------------------------
+
+Language: eng
+Title: Signs@L.Y
+Format: ass (ass)
+URL: https://pub-02a3a857ed68473582dbf7ab469a3932.r2.dev/subtitles/19e0cd2d03438483_eng_1.ass
+Filename: 19e0cd2d03438483_eng_1.ass
+
+--------------------------------------------------------------------------------
+
+Language: eng
+Title: Dialogue@DDY
+Format: ass (ass)
+URL: https://pub-02a3a857ed68473582dbf7ab469a3932.r2.dev/subtitles/9f7f284aca35efae_eng_2.ass
+Filename: 9f7f284aca35efae_eng_2.ass
+
+--------------------------------------------------------------------------------
+
